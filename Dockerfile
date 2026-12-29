@@ -1,4 +1,4 @@
-FROM alpine/java:21-jdk
+FROM docker.io/alpine/java:21-jdk
 
 WORKDIR /app
 
