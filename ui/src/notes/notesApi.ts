@@ -1,6 +1,7 @@
 import Note from './Note.ts';
+import { API_URL } from '../config.ts';
 
-const baseUrl = `${import.meta.env.VITE_API_URL}/notes`
+const baseUrl = `${API_URL}/notes`
 
 const notesApi = {
   async getNotes(fromDate: string, toDate: string): Promise<Note[]> {

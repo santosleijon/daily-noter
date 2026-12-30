@@ -17,10 +17,6 @@ if ! printf '%s\n' "$VERSION" | grep -Eq '^[0-9]+\.[0-9]+\.[0-9]+$'; then
     exit 1
 fi
 
-if [ ! -f "$REPO_ROOT/ui/.env.production" ]; then
-    echo "Warning: ui/.env.production not found; Vite will fall back to ui/.env." >&2
-fi
-
 IMAGE="santosleijon/daily-noter-frontend:$VERSION"
 IMAGE_LATEST="santosleijon/daily-noter-frontend:latest"
 

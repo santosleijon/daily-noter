@@ -1,6 +1,7 @@
 import UserSession from './UserSession.ts';
+import { API_URL } from '../config.ts';
 
-const baseUrl = `${import.meta.env.VITE_API_URL}/users`
+const baseUrl = `${API_URL}/users`
 
 const usersApi = {
   async login(email: string, password: string) {
