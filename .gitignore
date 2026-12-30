@@ -43,3 +43,4 @@ build/
 /ops/run-frontend-container-prod.sh
 /http-client.private.env.json
 /ui/.env.production
+/scripts/*deploy*.sh
